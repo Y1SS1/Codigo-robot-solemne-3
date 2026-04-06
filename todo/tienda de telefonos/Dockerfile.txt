@@ -1,0 +1,9 @@
+# Usar la imagen ligera de nginx como base [cite: 640]
+FROM nginx:alpine
+
+# Copiar el HTML y el CSS al directorio del servidor [cite: 647]
+COPY index.html /usr/share/nginx/html/index.html
+COPY styles.css /usr/share/nginx/html/styles.css
+
+# Si tienes imágenes, copia la carpeta [cite: 477]
+# COPY img/ /usr/share/nginx/html/img/

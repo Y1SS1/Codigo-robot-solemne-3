@@ -1,0 +1,46 @@
+/* Estilos generales del documento */
+body {
+    font-family: Arial, sans-serif; /* Sugerido en el lab */ [cite: 370]
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #1e88e5; /* Color azul institucional */ [cite: 382]
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* ESTILO PARA ALINEACIÓN HORIZONTAL */
+.vitrina-horizontal {
+    display: flex;             /* Pone los hijos en línea horizontal */
+    justify-content: center;   /* Centra el grupo de zapatillas */
+    gap: 15px;                 /* Espacio entre cada zapatilla */
+    padding: 20px;
+}
+
+.producto {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;        /* Bordes redondeados requeridos */ [cite: 427, 467]
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra requerida */ [cite: 429, 467]
+    text-align: center;
+    width: 180px;              /* Ancho fijo para cada tarjeta */
+}
+
+.producto img {
+    width: 100%;               /* La imagen se ajusta al ancho de la tarjeta */
+    height: auto;
+    border-radius: 4px;
+}
+
+.precio {
+    color: #dc3545;            /* Rojo para destacar el precio */ [cite: 180]
+    font-weight: bold;
+}
